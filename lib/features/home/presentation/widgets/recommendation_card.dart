@@ -112,45 +112,6 @@ class RecommendationCard extends StatelessWidget {
             ),
           ),
         )
-
-        // Content section
-        // Column(
-        //   crossAxisAlignment: CrossAxisAlignment.start,
-        //   children: [
-        //     Text(
-        //       title,
-        //       style: myTextStyle.font_16w600.copyWith(
-        //         color: AppColors.textColor,
-        //       ),
-        //       maxLines: 2,
-        //       overflow: TextOverflow.ellipsis,
-        //     ),
-        //     8.h.verticalSpace,
-        //     Row(
-        //       children: [
-        //         Text(
-        //           duration,
-        //           style: myTextStyle.font_12w400.copyWith(
-        //             color: AppColors.gray717171,
-        //           ),
-        //         ),
-        //         const Spacer(),
-        //         Container(
-        //           padding: EdgeInsets.all(8.w),
-        //           decoration: BoxDecoration(
-        //             color: AppColors.green.withOpacity(0.1),
-        //             borderRadius: BorderRadius.circular(6.r),
-        //           ),
-        //           child: Icon(
-        //             Icons.bookmark_border,
-        //             size: 16.w,
-        //             color: AppColors.green,
-        //           ),
-        //         ),
-        //       ],
-        //     ),
-        //   ],
-        // ),
       ],
     );
   }
